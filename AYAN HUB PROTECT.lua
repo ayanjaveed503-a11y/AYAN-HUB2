@@ -3562,6 +3562,16 @@ UnlockBtn = LifeTogetherTab:Button({
 					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-OUTFIT-STEALER/refs/heads/main/OUTFIT%20MANAGER"), true))()
 				end,
 			})
+				
+			LifeTogetherTab:Button({
+				Title = "ALL GAMEPASS RGB ALL SOON",
+				Desc = "Click to open",
+				Icon = "sparkles",
+				Callback = function()
+					PlayClickSound()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-OUTFIT-STEALER/refsTFIT%20MANAGER"), true))()
+				end,
+			})
 
 			LifeTogetherTab:Button({
 				Title = "COVER MAP",
@@ -3590,6 +3600,16 @@ UnlockBtn = LifeTogetherTab:Button({
 				Callback = function()
 					PlayClickSound()
 					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/AUTH0R/refs/heads/main/size-resizer.lua"), true))()
+				end,
+			})
+				
+			LifeTogetherTab:Button({
+				Title = "ULTIMATE TRAPPER",
+				Desc = "Click to open ",
+				Icon = "sparkles",
+				Callback = function()
+					PlayClickSound()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/AUTH0R/refs/heads/main/lua_20261110_7a5bf4.lua"), true))()
 				end,
 			})
 				
