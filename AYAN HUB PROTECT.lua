@@ -3594,12 +3594,12 @@ UnlockBtn = LifeTogetherTab:Button({
 			})
 
 			LifeTogetherTab:Button({
-				Title = "TRAP CHAIR",
+				Title = "TRAPPER",
 				Desc = "Click to open ",
 				Icon = "sparkles",
 				Callback = function()
 					PlayClickSound()
-					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-HUB-TRAP-CHAIds/main/AYAN%20HUB%20TRAP%20CHAIR"), true))()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/AUTH0R/refs/heads/main/trapperv3.lua"), true))()
 				end,
 			})
 		else
