@@ -3592,6 +3592,16 @@ UnlockBtn = LifeTogetherTab:Button({
 					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/AUTH0R/refs/heads/main/size-resizer.lua"), true))()
 				end,
 			})
+				
+			LifeTogetherTab:Button({
+				Title = "VOID TRAPPER",
+				Desc = "Click to open ",
+				Icon = "sparkles",
+				Callback = function()
+					PlayClickSound()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/AUTH0R/refs/heads/main/void-trapper.lua"), true))()
+				end,
+			})
 
 			LifeTogetherTab:Button({
 				Title = "TRAPPER",
