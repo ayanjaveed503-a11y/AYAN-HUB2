@@ -3375,8 +3375,8 @@ local BangScriptList = {
 	{ Title = "MOUTH BANG", Desc = "Execute Bang script 2", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/mouthbang.lua" },
 	{ Title = "MULTI BANG", Desc = "Execute Bang script 3", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/Multi%20bang.lua" },
 	{ Title = "UNLIMITED TARGET BANG", Desc = "Execute Bang script 4", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/Unlimited%20target%20bang.lua" },
-	{ Title = "BANG LOADSTRING 5", Desc = "Execute Bang script 5", Url = "https://raw.githubusercontent.com/your-username/bang5/main/script.lua" },
-	{ Title = "BANG LOADSTRING 6", Desc = "Execute Bang script 6", Url = "https://raw.githubusercontent.com/your-username/bang6/main/script.lua" },
+	{ Title = "DRX BANG", Desc = "Execute Bang script 5", Url = "https://scriptblox.com/raw/Brookhaven-RP-Drx-Bang-237478" },
+	{ Title = "TXR BANG", Desc = "Execute Bang script 6", Url = "https://scriptblox.com/raw/Brookhaven-RP-TXR-BANG-233812" },
 }
 
 for _, bangItem in ipairs(BangScriptList) do
@@ -3403,10 +3403,10 @@ EmoteTab:Section({ Title = "Emote Scripts", Icon = "sparkles", Opened = true })
 
 local EmoteList = {
 	{ Title = "GAZE EMOTE", Desc = "Execute Emote script 1", Url = "https://raw.githubusercontent.com/Gazer-Ha/Gaze-stuff/refs/heads/main/Gaze%20emote" },
-	{ Title = "EMOTE LOADSTRING 2", Desc = "Execute Emote script 2", Url = "https://raw.githubusercontent.com/your-username/emote2/main/script.lua" },
-	{ Title = "EMOTE LOADSTRING 3", Desc = "Execute Emote script 3", Url = "https://raw.githubusercontent.com/your-username/emote3/main/script.lua" },
-	{ Title = "EMOTE LOADSTRING 4", Desc = "Execute Emote script 4", Url = "https://raw.githubusercontent.com/your-username/emote4/main/script.lua" },
-	{ Title = "EMOTE LOADSTRING 5", Desc = "Execute Emote script 5", Url = "https://raw.githubusercontent.com/your-username/emote5/main/script.lua" },
+	{ Title = "AYANNU PREMIUM EMOTE", Desc = "Execute Emote script 2", Url = "https://raw.githubusercontent.com/your-username/emote2/main/script.lua" },
+	{ Title = "7yd7 EMOTE", Desc = "Execute Emote script 3", Url = "https://raw.githubusercontent.com/7yd7/Hub/refs/heads/Branch/GUIS/Emotes.lua" },
+	{ Title = "MONK EMOTE", Desc = "Execute Emote script 4", Url = "https://raw.githubusercontent.com/MANASMCPE/FeMonKEmotesBy/refs/heads/main/EmotesByMonK_Draggable_Minimize.lua" },
+	{ Title = "AxeL EMOTE", Desc = "Execute Emote script 5", Url = "https://scriptblox.com/raw/Brookhaven-RP-AxeL-Emotes-233481" },
 }
 
 for _, item in ipairs(EmoteList) do
@@ -3432,17 +3432,17 @@ local AllSpammerTab = window:Tab({
 AllSpammerTab:Section({ Title = "All Spammer Scripts", Icon = "message-square", Opened = true })
 
 local SpammerList = {
-	{ Title = "AYANUU SPAMMER", Desc = "Execute Spammer script 1", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/AYAN%20SPAMMER" },
-	{ Title = "BUNNY SPAMMER", Desc = "Execute Spammer script 2", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-SPAM/refs/heads/main/" },
+	{ Title = "AYANUU PREMIUM SPAMMER", Desc = "Execute Spammer script 1", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-SPAM/refs/heads/main/AYANUU%20OG%20SPAMMER.lua" },
+	{ Title = "BUNNY SPAMMER", Desc = "Execute Spammer script 2", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-SPAM/refs/heads/main/BUNNY%20SPAMMER2.lua" },
 	{ Title = "TALHA SPAMMER", Desc = "Execute Spammer script 3", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-SPAM/refs/heads/main/TALHA%20SPAMMER.lua" },
 	{ Title = "MEHDI SPAMMER", Desc = "Execute Spammer script 4", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/MEHDI%20SPAM.txt" },
 	{ Title = "ARHAN SPAMMER", Desc = "Execute Spammer script 5", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/ARHAN%20SPAM.txt" },
 	{ Title = "SAMRAT SPAMMER", Desc = "Execute Spammer script 6", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/SAMRAT%20SPAM.txt" },
-	{ Title = "TRIO SPAMMER", Desc = "Execute Spammer script 7", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/TRIO%20SPAM%20.txt" },
+	{ Title = "UMAIR SPAMMER", Desc = "Execute Spammer script 7", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/Umair%20spammer.lua" },
 	{ Title = "MIKEY SPAMMER", Desc = "Execute Spammer script 8", Url = "https://raw.githubusercontent.com/MuddyyXScripts/MIKEY-SPAMMER-V1/refs/heads/main/ObfuscatedByMonKFuscate.luau%20(5).txt" },
 	{ Title = "BUNNY SPAMMER 2", Desc = "Execute Spammer script 9", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-SPAM/refs/heads/main/BUNNY%20SPAM.txt" },
-	{ Title = "SPAMMER LOADSTRING 10", Desc = "Execute Spammer script 10", Url = "https://raw.githubusercontent.com/your-username/spammer10/main/script.lua" },
-	{ Title = "SPAMMER LOADSTRING 11", Desc = "Execute Spammer script 11", Url = "https://raw.githubusercontent.com/your-username/spammer11/main/script.lua" },
+	{ Title = "SHIV SPAMMER", Desc = "Execute Spammer script 10", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/SHIV%20SPAMMER.lua" },
+	{ Title = "LOADSTRING SPAMMER", Desc = "Execute Spammer script 11", Url = "https://raw.githubusercontent.com/your-username/spammer11/main/script.lua" },
 	{ Title = "SPAMMER LOADSTRING 12", Desc = "Execute Spammer script 12", Url = "https://raw.githubusercontent.com/your-username/spammer12/main/script.lua" },
 	{ Title = "SPAMMER LOADSTRING 13", Desc = "Execute Spammer script 13", Url = "https://raw.githubusercontent.com/your-username/spammer13/main/script.lua" },
 	{ Title = "SPAMMER LOADSTRING 14", Desc = "Execute Spammer script 14", Url = "https://raw.githubusercontent.com/your-username/spammer14/main/script.lua" },
