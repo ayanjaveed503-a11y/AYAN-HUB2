@@ -3506,7 +3506,7 @@ local LifeTogetherTab = window:Tab({
 
 LifeTogetherTab:Section({ Title = "Life Together (Locked)", Icon = "lock", Opened = true })
 
-local TabPassword = "8899"
+local TabPassword = "6677"
 local EnteredPassword = ""
 local IsUnlocked = false
 
