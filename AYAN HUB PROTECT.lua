@@ -3602,6 +3602,26 @@ UnlockBtn = LifeTogetherTab:Button({
 					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/AUTH0R/refs/heads/main/size-resizer.lua"), true))()
 				end,
 			})
+        
+			LifeTogetherTab:Button({
+				Title = "CAR TROLLER V1",
+				Desc = "Click to open ",
+				Icon = "sparkles",
+				Callback = function()
+					PlayClickSound()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-HUB2/refs/heads/main/CAR%20TROLLER%20V1.lua"), true))()
+				end,
+			})
+
+			LifeTogetherTab:Button({
+				Title = "CAR TROLLER V2",
+				Desc = "Click to open ",
+				Icon = "sparkles",
+				Callback = function()
+					PlayClickSound()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-HUB2/refs/heads/main/CAR%20TROLLER%20V2%20.lua"), true))()
+				end,
+			})
 				
 			LifeTogetherTab:Button({
 				Title = "ULTIMATE TRAPPER",
