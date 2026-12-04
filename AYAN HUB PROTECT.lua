@@ -3301,7 +3301,7 @@ ShieldTab:Toggle({
 --// 5. ANTIBANG TAB
 --// =========================================================================
 local AntiBangTab = window:Tab({
-	Title = "ANTIBANG",
+	Title = "ANTIBANG/FAKEOUT",
 	Icon = "shield-alert",
 })
 
@@ -3344,7 +3344,7 @@ local AntiBangList = {
 	{ Title = "BEST ANTIBANG", Desc = "Execute AntiBang script 1", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/ANTIBANG.lua" },
 	{ Title = "ONECLICK ANTIBANG", Desc = "Execute AntiBang script 2", Url = "https://scriptblox.com/raw/Universal-Script-Anti-Bang-48256" },
 	{ Title = "AIR ANTIBANG", Desc = "Execute AntiBang script 3", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/AIR%20ANTIBANG.lua" },
-	{ Title = "OUTFAKE", Desc = "Execute AntiBang script 4", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/FAKEOUT%20ANTIBANG.lua" },
+	{ Title = "FAKEOUT", Desc = "Execute AntiBang script 4", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/FAKEOUT%20ANTIBANG.lua" },
 	{ Title = "TELEPORTER V1", Desc = "Execute AntiBang script 5", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/TELEPORTERV1%20ANTIBANG.lua" },
 }
 
