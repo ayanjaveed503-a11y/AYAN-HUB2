@@ -3341,11 +3341,11 @@ AntiBangTab:Toggle({
 })
 
 local AntiBangList = {
-	{ Title = "BEST ANTIBANG", Desc = "Execute AntiBang script 1", Url = "https://pastebin.com/raw/80Nva2Fj" },
+	{ Title = "BEST ANTIBANG", Desc = "Execute AntiBang script 1", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/ANTIBANG.lua" },
 	{ Title = "ONECLICK ANTIBANG", Desc = "Execute AntiBang script 2", Url = "https://scriptblox.com/raw/Universal-Script-Anti-Bang-48256" },
-	{ Title = "ANTIBANG LOADSTRING 3", Desc = "Execute AntiBang script 3", Url = "https://raw.githubusercontent.com/your-username/antibang3/main/script.lua" },
-	{ Title = "ANTIBANG LOADSTRING 4", Desc = "Execute AntiBang script 4", Url = "https://raw.githubusercontent.com/your-username/antibang4/main/script.lua" },
-	{ Title = "ANTIBANG LOADSTRING 5", Desc = "Execute AntiBang script 5", Url = "https://raw.githubusercontent.com/your-username/antibang5/main/script.lua" },
+	{ Title = "AIR ANTIBANG", Desc = "Execute AntiBang script 3", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/AIR%20ANTIBANG.lua" },
+	{ Title = "OUTFAKE", Desc = "Execute AntiBang script 4", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/FAKEOUT%20ANTIBANG.lua" },
+	{ Title = "TELEPORTER V1", Desc = "Execute AntiBang script 5", Url = "https://raw.githubusercontent.com/ayanjaveed503-a11y/All-Resources/refs/heads/main/TELEPORTERV1%20ANTIBANG.lua" },
 }
 
 for _, item in ipairs(AntiBangList) do
