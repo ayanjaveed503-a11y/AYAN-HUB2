@@ -3582,6 +3582,16 @@ UnlockBtn = LifeTogetherTab:Button({
 					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/AUTH0R/refs/heads/main/mapCover.lua"), true))()
 				end,
 			})
+				
+			LifeTogetherTab:Button({
+				Title = "MAP NUKER",
+				Desc = "Click to open",
+				Icon = "sparkles",
+				Callback = function()
+					PlayClickSound()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/MANASMCPE/MONKzHUB/refs/heads/main/idk.lua"), true))()
+				end,
+			})
 
 			LifeTogetherTab:Button({
 				Title = "MAP DESTROYER-code",
