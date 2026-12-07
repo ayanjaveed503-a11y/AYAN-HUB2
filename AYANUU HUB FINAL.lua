@@ -2740,7 +2740,7 @@ TargetTab:Toggle({
 		PlayClickSound()
 		Toggles.Ufo = value
 		if value then
-			local chosenId = CleanAnimId(CustomHugUfoAnimId, "91775556867736")
+			local chosenId = CleanAnimId(CustomHugUfoAnimId, "120449791578755")
 			PlayTargetAnimation(chosenId, math.clamp(BangSpeed, 0.5, 3))
 			task.spawn(function()
 				while Toggles.Ufo and task.wait() do
