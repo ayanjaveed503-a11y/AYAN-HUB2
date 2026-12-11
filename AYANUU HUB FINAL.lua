@@ -1095,7 +1095,7 @@ local function ToggleAyanuuAFK(state)
 	TitleLabel.Size = UDim2.new(1, -45, 1, 0)
 	TitleLabel.Position = UDim2.new(0, 45, 0, 0)
 	TitleLabel.BackgroundTransparency = 1
-	TitleLabel.Text = "AYANUU AFK"
+	TitleLabel.Text = "ANTIAFK"
 	TitleLabel.TextColor3 = Color3.fromRGB(255, 40, 40)
 	TitleLabel.TextSize = 15
 	TitleLabel.Font = Enum.Font.FredokaOne
