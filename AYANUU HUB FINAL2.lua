@@ -2842,7 +2842,7 @@ TargetTab:Toggle({
 		PlayClickSound()
 		Toggles.Suck = value
 		if value then
-			PlayTargetAnimation(105919095840646, math.clamp(BangSpeed, 0.5, 4))
+			PlayTargetAnimation(84624681260553, math.clamp(BangSpeed, 0.5, 4))
 			task.spawn(function()
 				while Toggles.Suck and task.wait() do
 					pcall(function()
@@ -2872,7 +2872,7 @@ TargetTab:Toggle({
 		PlayClickSound()
 		Toggles.MouthSuck = value
 		if value then
-			PlayTargetAnimation(105919095840646, math.clamp(BangSpeed, 0.5, 4))
+			PlayTargetAnimation(84624681260553, math.clamp(BangSpeed, 0.5, 4))
 			task.spawn(function()
 				while Toggles.MouthSuck and task.wait() do
 					pcall(function()
@@ -2933,7 +2933,7 @@ TargetTab:Toggle({
 		PlayClickSound()
 		Toggles.Ufo = value
 		if value then
-			local chosenId = CleanAnimId(CustomHugUfoAnimId, "120449791578755")
+			local chosenId = CleanAnimId(CustomHugUfoAnimId, "91775556867736")
 			PlayTargetAnimation(chosenId, math.clamp(BangSpeed, 0.5, 3))
 			task.spawn(function()
 				while Toggles.Ufo and task.wait() do
