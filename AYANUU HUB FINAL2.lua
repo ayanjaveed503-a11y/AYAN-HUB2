@@ -45,7 +45,7 @@ end
 --// SERVICES & GLOBAL VARIABLES
 local TargetPlayer = nil
 local BangSpeed = 1
-local CustomHugUfoAnimId = "88712283515515"
+local CustomHugUfoAnimId = "91775556867736"
 local CustomSpeed = 16
 local CustomJumpPower = 50
 local fovPlayer = 70
@@ -2933,7 +2933,7 @@ TargetTab:Toggle({
 		PlayClickSound()
 		Toggles.Ufo = value
 		if value then
-			local chosenId = CleanAnimId(CustomHugUfoAnimId, "84624681260553")
+			local chosenId = CleanAnimId(CustomHugUfoAnimId, "91775556867736")
 			PlayTargetAnimation(chosenId, math.clamp(BangSpeed, 0.5, 3))
 			task.spawn(function()
 				while Toggles.Ufo and task.wait() do
