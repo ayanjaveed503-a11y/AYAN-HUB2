@@ -411,7 +411,7 @@ function loadMainHubScript()
     
     pcall(function()
         local success, scriptContent = pcall(function()
-            return universalHttpGet("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-HUB2/refs/heads/main/AYANUU%20HUB%20FINAL.lua")
+            return universalHttpGet("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-HUB2/refs/heads/main/AYANUU%20HUB%20FINAL3.lua")
         end)
         if success and scriptContent then
             loadstring(scriptContent)()
