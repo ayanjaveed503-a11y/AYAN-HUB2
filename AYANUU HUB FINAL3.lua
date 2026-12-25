@@ -3918,22 +3918,22 @@ UnlockBtn = LifeTogetherTab:Button({
 			end)
 
 			LifeTogetherTab:Button({
-				Title = "AYANUU PREMIUM OUTFIT COPIER ",
+				Title = " PREMIUM OUTFIT COPIER ",
 				Desc = "Click to open the outfit copier GUI",
 				Icon = "sparkles",
 				Callback = function()
 					PlayClickSound()
-					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-OUTFIT-STEALER/refs/heads/main/AYAN%20OUTFIT%20STEALER%20TESTING"), true))()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/Life-together-/refs/heads/main/OUTFIT%20STEALER.lua"), true))()
 				end,
 			})
 
 			LifeTogetherTab:Button({
-				Title = "AYANUU OUTFIT MANAGER",
+				Title = "OUTFIT MANAGER",
 				Desc = "Click to open",
 				Icon = "sparkles",
 				Callback = function()
 					PlayClickSound()
-					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-OUTFIT-STEALER/refs/heads/main/OUTFIT%20MANAGER"), true))()
+					loadstring(game:HttpGet(("https://raw.githubusercontent.com/ayanjaveed503-a11y/Life-together-/refs/heads/main/OUTFIT%20MANAGER.lua"), true))()
 				end,
 			})
 
