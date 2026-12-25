@@ -15,7 +15,7 @@ local windui = loadstring(game:HttpGet("https://raw.githubusercontent.com/nxvap/
 
 local window = windui:CreateWindow({
 	Title = "👑 AYANUU HUB Client ( Universal ) 👑",
-	Author = "AYANUU 👑 · " .. localPlayer.DisplayName,
+	Author = "👑 AYANUU X · " .. localPlayer.DisplayName,
 	Icon = "crown",
 	Size = UDim2.fromOffset(540, 420),
 	Transparent = true,
@@ -2491,7 +2491,7 @@ HomeTab:Space()
 
 HomeTab:Paragraph({
 	Title = "👑 AYANUU HUB 👑",
-	Desc = "👑 MADE BY AYANUU 👑 | ID: ZM_AYANUU | INSTA ID: ",
+	Desc = "👑 MADE BY AYANUU 👑 | ID: ZM_AYANUU | INSTA ID: itz_.ayanuu ",
 	Icon = "crown",
 })
 
@@ -2506,7 +2506,7 @@ HomeTab:Space()
 HomeTab:Section({
 	Title = [[
 👑AYANUU HUB👑, Multilingual and multifunctional client, offering a variety of options for you.
-Developed by AYANUU 👑 ROBLOX ID: AYANUU160 INSTA ID:  ]],
+Developed by AYANUU 👑 ROBLOX ID: AYANUU160 INSTA ID: itz_.ayanuu ]],
 	TextSize = 15,
 	TextTransparency = 0.35,
 	FontWeight = Enum.FontWeight.Medium,
