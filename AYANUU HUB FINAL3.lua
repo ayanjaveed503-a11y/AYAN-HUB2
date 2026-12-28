@@ -3756,22 +3756,22 @@ local Spammer2Tab = window:Tab({
 Spammer2Tab:Section({ Title = "Spammer-2 Scripts", Icon = "message-square", Opened = true })
 
 Spammer2Tab:Button({
-	Title = "SPAMMER LOADSTRING 1",
+	Title = "AYANUU HUB SPAMMER 1",
 	Desc = "Execute Spammer-2 script 1",
 	Icon = "message-square",
 	Callback = function()
 		PlayClickSound()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/your-username/spammer2-1/main/script.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYANUU-HUB-ALL-SPAMMER/refs/heads/main/AYANUU%20HUB%20SPAMMER%201.lua"))()
 	end,
 })
 
 Spammer2Tab:Button({
-	Title = "SPAMMER LOADSTRING 2",
+	Title = "AYANUU HUB SPAMMER 2",
 	Desc = "Execute Spammer-2 script 2",
 	Icon = "message-square",
 	Callback = function()
 		PlayClickSound()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/your-username/spammer2-2/main/script.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYANUU-HUB-ALL-SPAMMER/refs/heads/main/AYANUU%20HUB%20SPAMMER%202.lua"))()
 	end,
 })
 
