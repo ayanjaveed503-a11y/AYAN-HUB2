@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://script-protecter.vercel.app/loader/4e16881860"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-HUB2/refs/heads/main/AYANUU%20HUB%20LOADINGSCREEN3.lua"))()
